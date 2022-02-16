@@ -1,6 +1,6 @@
 Welcome to the game-of-life-modern-java wiki!
 
-#Introduction (describe the chosen project, what does the system do, where did you find it, why did you select it)
+Introduction (describe the chosen project, what does the system do, where did you find it, why did you select it)
 
 Migration to CI (describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
 

@@ -11,7 +11,7 @@ Every cell (square block) can have one of two states, live or dead. There are th
 2. Death: Any live cell with less than 2 neighbours dies (of under-population) or more than 3 neighbours dies (of over-population)
 3. Births: Any dead cell with exactly 3 neighbours becomes alive
 
-The program we selected implements this game. This program was found on Github and we chose this project as this project already had a build script and some tests made which we can utilize when creating our CI workflow. Additionally one of our group members has previous experience working on a Conway's Game of Life.
+The program we selected implements this game. This program was found on Github and we chose this project as this project already had a build script and some tests made which we can utilize when creating our CI workflow. Additionally one of our group members has previous experience working on a Conway's Game of Life program.
 
 ## Migration to CI 
 (describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)

@@ -1,6 +1,6 @@
 Welcome to the game-of-life-modern-java wiki!
 
-##Introduction 
+## Introduction 
 (describe the chosen project, what does the system do, where did you find it, why did you select it)
 The project we have chosen for this assignment is a Java implementation of Conway's Game of Life. As described by [playthegameoflife.com](https://playgameoflife.com/):
 >The Game of Life is not your typical computer game. It is a cellular automaton, and was invented by Cambridge mathematician John Conway. 

@@ -10,14 +10,14 @@ Every cell (square block) can have one of two states, live or dead. There are th
 3. Births: Any dead cell with exactly 3 neighbours becomes alive
 The program we selected implements this game. This program was found on Github and we chose this project as this project already had a build script and some tests made which we can utilize when creating our CI workflow. Additionally one of our group members has previous experience working on a Conway's Game of Life.
 
-##Migration to CI 
+## Migration to CI 
 (describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
 
-##CI Workflows
+## CI Workflows
 Explain the CI workflows you have set up.
 
-##CI Change Scenario 
+## CI Change Scenario 
 (describe a sample scenario with screen shots that shows the CI workflows at work)
 
-##Team work log 
+## Team work log 
 (describe a log book of all work that team members performed on this project, including times and tasks performed.)

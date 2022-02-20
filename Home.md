@@ -17,10 +17,12 @@ The program we selected implements this game. This program was found on Github a
 (describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
 
 ## CI Workflows
-Explain the CI workflows you have set up.
+(Explain the CI workflows you have set up.)
 
 ## CI Change Scenario 
 (describe a sample scenario with screen shots that shows the CI workflows at work)
 
 ## Team work log 
-(describe a log book of all work that team members performed on this project, including times and tasks performed.)
+| Member(s) | Task                                           | Time Spent |
+| --------- | ---------------------------------------------- | ---------- |
+| Karen     | Drafted Introduction section of wiki Home page |            |

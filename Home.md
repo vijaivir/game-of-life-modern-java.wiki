@@ -63,13 +63,13 @@ The second workflow adds an "approved" tag to pull requests upon passing review.
 (describe a sample scenario with screen shots that shows the CI workflows at work)
 
 ## Team work log 
-| Member(s) | Associated Items | Task                                                                | Time Spent (hrs) |
-| --------- | ---------------- | ------------------------------------------------------------------- | ---------------- |
-| Karen     | #1               | Drafted Introduction section of wiki Home page                      | 0.25             |
-| Owen      | #1 #2 #3 #5      | Created issues                                                      | 0.5              |
-| Owen      | #2 #4            | Created CI workflow for existing Gradle script, opened pull request | 1.5              |
-| Jai       | #5               | Setup branch protection                                             |                  |
-| Karen     | #2 #4            | Configured webdriver test to run in GitHub workflow                 | 2.0              |
-| Owen      | #3 #8            | Created approval workflow and pull request                          | 0.5              |
-| Karen     | #1               | Drafted Migration to CI section of wiki Home page                   | 0.5              |
-| Owen      | #1               | Drafted CI Workflows section of wiki Home page                      | 0.5              |
+| Member(s) | Task                                                                | Time Spent (hrs) |
+| --------- | ------------------------------------------------------------------- | ---------------- |
+| Karen     | Drafted Introduction section of wiki Home page                      | 0.25             |
+| Owen      | Created issues                                                      | 0.5              |
+| Owen      | Created CI workflow for existing Gradle script, opened pull request | 1.5              |
+| Jai       | Setup branch protection                                             |                  |
+| Karen     | Configured webdriver test to run in GitHub workflow                 | 2.0              |
+| Owen      | Created approval workflow and pull request                          | 0.5              |
+| Karen     | Drafted Migration to CI section of wiki Home page                   | 0.5              |
+| Owen      | Drafted CI Workflows section of wiki Home page                      | 0.5              |

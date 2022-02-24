@@ -17,6 +17,8 @@ The program we selected implements this game. This program was found on Github a
 
 After setting up the CI workflow, our build kept failing due to a test not passing. This test was a browser acceptance test that utilized selenium to see if the correct page loads and if the browser can evolve. As this test was not failing when run outside of Github with the same code, we could conclude that the code was not the problem but that the problem had to do with our Github CI setup. By studying the error message given in the “Actions” tab of Github we were able to conclude this test was failing as there was no webdriver in our current Github workspace. A WebDriverManager library was added in the build.gradle dependencies and the BrowserAcceptanceTest.java to allow for the management of any webdriver needed in our selenium testing to be automated. However, the build and the same test kept failing despite our addition of the WebDriverManager. Once again we examined the error and came to the conclusion that there may be incompatibilities  with the firefox and selenium versions so we changed the webdriver used to chrome, making sure to run it headless (without a visual browser window), and both the build and test passed.
 
+Another challenge we encountered was the classic 'main' vs 'master' issue when setting up branch protection.
+
 ## CI Workflows
 (Explain the CI workflows you have set up.)
 We have set up two workflows.

@@ -62,7 +62,7 @@ The second workflow adds an "approved" tag to pull requests upon passing review.
 ```
 
 ## CI Change Scenario 
-(describe a sample scenario with screen shots that shows the CI workflows at work)
+(describe a sample scenario with screenshots that show the CI workflows at work)
 
 ## Team work log 
 | Member(s) | Task                                                                | Time Spent (hrs) |
@@ -75,3 +75,4 @@ The second workflow adds an "approved" tag to pull requests upon passing review.
 | Owen      | Created approval workflow and pull request                          | 0.5              |
 | Karen     | Drafted Migration to CI section of wiki Home page                   | 0.5              |
 | Owen      | Drafted CI Workflows section of wiki Home page                      | 0.5              |
+| Jai       | Drafted CI Change Scenario section of wiki Home page                | 0.5              |

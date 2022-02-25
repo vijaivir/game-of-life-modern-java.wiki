@@ -64,6 +64,19 @@ The second workflow adds an "approved" tag to pull requests upon passing review.
 ## CI Change Scenario 
 (describe a sample scenario with screenshots that show the CI workflows at work)
 
+Assume that a contributor wishes to propose some changes to `gradle.yml` by creating a new branch for the commit and starting a pull request. 
+
+![](https://github.com/realjaidhaliwal/game-of-life-modern-java/blob/f845d035d2336fd03d6a501ba2e95bb24aa93349/screenshots/Screen%20Shot%202022-02-25%20at%206.55.21%20AM.png)
+
+As soon as they submit the request, the Java CI with Gradle workflow is triggered and the build script is executed. 
+
+![](https://github.com/realjaidhaliwal/game-of-life-modern-java/blob/f845d035d2336fd03d6a501ba2e95bb24aa93349/screenshots/Screen%20Shot%202022-02-25%20at%206.56.03%20AM.png)
+
+A successful workflow run indicates that the proposed changes result in a successful build and the branch can be merged with `master`, following approval from a contributor as specified in the branch protection rule. 
+
+![](https://github.com/realjaidhaliwal/game-of-life-modern-java/blob/f845d035d2336fd03d6a501ba2e95bb24aa93349/screenshots/Screen%20Shot%202022-02-25%20at%206.56.38%20AM.png)
+
+
 ## Team work log 
 | Member(s) | Task                                                                | Time Spent (hrs) |
 | --------- | ------------------------------------------------------------------- | ---------------- |

@@ -19,7 +19,6 @@ After setting up the CI workflow, our build kept failing due to a test not passi
 Another challenge we encountered was the classic 'main' vs 'master' issue when setting up branch protection.
 
 ## CI Workflows
-(Explain the CI workflows you have set up.)
 We have set up two workflows.
 
 ### [gradle.yml](https://github.com/realjaidhaliwal/game-of-life-modern-java/blob/master/.github/workflows/gradle.yml)

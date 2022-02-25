@@ -13,7 +13,6 @@ Every cell (square block) can have one of two states, live or dead. There are th
 The program we selected implements this game. This program was found on Github and we chose this project as this project already had a build script and some tests made which we can utilize when creating our CI workflow. Additionally one of our group members has previous experience working on a Conway's Game of Life program.
 
 ## Migration to CI 
-(describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
 
 After setting up the CI workflow, our build kept failing due to a test not passing. This test was a browser acceptance test that utilized selenium to see if the correct page loads and if the browser can evolve. As this test was not failing when run outside of Github with the same code, we could conclude that the code was not the problem but that the problem had to do with our Github CI setup. By studying the error message given in the “Actions” tab of Github we were able to conclude this test was failing as there was no webdriver in our current Github workspace. A WebDriverManager library was added in the build.gradle dependencies and the BrowserAcceptanceTest.java to allow for the management of any webdriver needed in our selenium testing to be automated. However, the build and the same test kept failing despite our addition of the WebDriverManager. Once again we examined the error and came to the conclusion that there may be incompatibilities  with the firefox and selenium versions so we changed the webdriver used to chrome, making sure to run it headless (without a visual browser window), and both the build and test passed.
 
@@ -62,7 +61,6 @@ The second workflow adds an "approved" tag to pull requests upon passing review.
 ```
 
 ## CI Change Scenario 
-(describe a sample scenario with screenshots that show the CI workflows at work)
 
 Assume that a contributor wishes to propose some changes to `gradle.yml` by creating a new branch for the commit and starting a pull request. 
 
@@ -83,7 +81,7 @@ A successful workflow run indicates that the proposed changes result in a succes
 | Karen     | Drafted Introduction section of wiki Home page                      | 0.25             |
 | Owen      | Created issues                                                      | 0.5              |
 | Owen      | Created CI workflow for existing Gradle script, opened pull request | 1.5              |
-| Jai       | Setup branch protection                                             |                  |
+| Jai       | Setup branch protection                                             | 0.25             |
 | Karen     | Configured webdriver test to run in GitHub workflow                 | 2.0              |
 | Owen      | Created approval workflow and pull request                          | 0.5              |
 | Karen     | Drafted Migration to CI section of wiki Home page                   | 0.5              |

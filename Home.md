@@ -1,8 +1,6 @@
 Welcome to the game-of-life-modern-java wiki!
 
-# Milestone 2
-
-## Introduction 
+# Introduction 
 
 The project we have chosen for this assignment is a Java implementation of Conway's Game of Life. As described by [playthegameoflife.com](https://playgameoflife.com/):
 >The Game of Life is not your typical computer game. It is a cellular automaton, and was invented by Cambridge mathematician John Conway. 
@@ -14,7 +12,17 @@ Every cell (square block) can have one of two states, live or dead. There are th
 
 The program we selected implements this game. This program was found on Github and we chose this project as this project already had a build script and some tests made which we can utilize when creating our CI workflow. Additionally one of our group members has previous experience working on a Conway's Game of Life program.
 
+# Milestone 2
+
+## Code Smells
+
+## Testing Code
+
+## Refactoring
+
+### Refactoring 1: 
+
 ## Team work log 
-| Member(s) | Task            | Time Spent (hrs) |
-| --------- | --------------- | ---------------- |
-|           |                 |                  |
+| Member(s) | Task                             | Time Spent (hrs) |
+| --------- | -------------------------------- | ---------------- |
+| Owen      | Reorganized wiki for Milestone 2 | 10 mins          |

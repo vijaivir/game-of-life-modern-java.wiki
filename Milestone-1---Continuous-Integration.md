@@ -1,5 +1,3 @@
-Welcome to the game-of-life-modern-java wiki!
-
 ## Introduction 
 
 The project we have chosen for this assignment is a Java implementation of Conway's Game of Life. As described by [playthegameoflife.com](https://playgameoflife.com/):
